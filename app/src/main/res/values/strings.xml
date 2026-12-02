@@ -1,0 +1,133 @@
+<resources>
+    <string name="app_name">QuickResolve</string>
+
+    <!-- Navigation & Top Bars -->
+    <string name="nav_assistant">Assistant</string>
+    <string name="nav_tickets">Tickets</string>
+    <string name="nav_solutions">Solutions</string>
+    <string name="nav_profile">Profile</string>
+    <string name="subtitle_active_tickets">Active Tickets</string>
+    <string name="subtitle_assistant_chat">Assistant Chat</string>
+    <string name="subtitle_solutions_hub">Solutions Hub</string>
+    <string name="subtitle_account_settings">Account Profile</string>
+    <string name="title_ticket_details">Ticket Details</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_quickresolve_logo">QuickResolve Logo</string>
+    <string name="cd_notifications">Notifications</string>
+    <string name="cd_profile_avatar">User Profile</string>
+    <string name="cd_user_status_avatar">User online status portrait</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_more_options">More options</string>
+    <string name="cd_voice_input">Voice input</string>
+    <string name="cd_scan_upload">Scan or upload image</string>
+    <string name="cd_attach_file">Add attachment or image</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_thumbs_up">Mark response helpful</string>
+    <string name="cd_thumbs_down">Mark response not helpful</string>
+    <string name="cd_dismiss_toast">Dismiss notification</string>
+    <string name="cd_specialist_avatar">Tier-2 Support Specialist</string>
+    <string name="cd_clear_attachment">Remove attached image</string>
+
+    <!-- Smart Triage Home -->
+    <string name="home_greeting_title">Hi there, what can we solve fast?</string>
+    <string name="home_greeting_subtitle">AI-powered instant resolutions in under 30s</string>
+    <string name="home_quick_ask_placeholder">Ask anything or tap an option…</string>
+    <string name="home_active_request_prefix">Active Request %1$s</string>
+    <string name="home_status_processing">Processing</string>
+    <string name="home_status_resolved">Resolved</string>
+    <string name="home_status_escalated">Specialist Live</string>
+    <string name="home_resolve_now">Resolve Now</string>
+    <string name="home_view_summary">View Summary</string>
+    <string name="home_instant_fixes_title">1-Tap Instant Fixes</string>
+    <string name="home_instant_fixes_subtitle">Zero typing required</string>
+    <string name="home_shortcuts_count">4 Shortcuts</string>
+    <string name="home_recent_history_title">Recent History</string>
+    <string name="home_view_all">View All</string>
+    <string name="home_show_less">Show Less</string>
+    <string name="home_start_new_chat">Start New Chat</string>
+
+    <!-- Shortcuts -->
+    <string name="shortcut_track_order">Track Order</string>
+    <string name="shortcut_track_order_sub">Live GPS &amp; ETA</string>
+    <string name="shortcut_instant_refund">Instant Refund</string>
+    <string name="shortcut_instant_refund_sub">Direct to payment</string>
+    <string name="shortcut_billing_plan">Billing &amp; Plan</string>
+    <string name="shortcut_billing_plan_sub">Invoices &amp; changes</string>
+    <string name="shortcut_report_issue">Report Issue</string>
+    <string name="shortcut_report_issue_sub">Fast diagnosis</string>
+
+    <!-- Assistant Fast-Resolution Chat -->
+    <string name="chat_bot_name">QuickResolve AI</string>
+    <string name="chat_instant_reply">Instant Reply</string>
+    <string name="chat_specialist_live">Tier-2 Specialist Joined</string>
+    <string name="chat_talk_to_human">Talk to Human</string>
+    <string name="chat_details">Details</string>
+    <string name="chat_hide_details">Hide</string>
+    <string name="chat_timestamp_today">Today, 9:41 AM</string>
+    <string name="chat_approved_processing">Approved • Processing</string>
+    <string name="chat_resolved_badge">Resolved • Verified</string>
+    <string name="chat_view_receipt">View Receipt</string>
+    <string name="chat_mark_resolved">Mark Resolved</string>
+    <string name="chat_marked_resolved">Resolved</string>
+    <string name="chat_was_helpful">Was this helpful?</string>
+    <string name="chat_thanks_feedback">Thanks for your feedback!</string>
+    <string name="chat_solved_in_14s">Solved in 14s</string>
+    <string name="chat_toast_resolved">Issue marked as resolved! Ticket %1$s archived.</string>
+    <string name="chat_input_placeholder">Type or speak…</string>
+    <string name="chat_ai_thinking">QuickResolve AI is checking…</string>
+    <string name="chat_retry">Retry</string>
+
+    <!-- Quick Reply Chips -->
+    <string name="chip_track_delivery">Track Delivery</string>
+    <string name="chip_modify_request">Modify Request</string>
+    <string name="chip_payment_help">Payment Help</string>
+    <string name="chip_something_else">Something Else</string>
+
+    <!-- Instant Human Escalation -->
+    <string name="escalation_wait_badge">UNDER 1 MIN WAIT</string>
+    <string name="escalation_connecting_title">Connecting to a specialist</string>
+    <string name="escalation_connected_title">Tier-2 specialist ready</string>
+    <string name="escalation_connecting_subtitle">Our tier-2 agent will take over seamlessly with full context.</string>
+    <string name="escalation_context_card_title">AI Chat Context Transferred</string>
+    <string name="escalation_status_ready">Ready</string>
+    <string name="escalation_status_syncing">Syncing…</string>
+    <string name="escalation_summary_caption">3-bullet AI summary of your session (no repeating yourself!):</string>
+    <string name="escalation_edit_details">Edit details</string>
+    <string name="escalation_refresh_ai">Refresh AI summary</string>
+    <string name="escalation_choose_connect">Choose How to Connect</string>
+    <string name="escalation_instant_routing">Instant routing</string>
+    <string name="escalation_continue_chat">Continue in Chat</string>
+    <string name="escalation_recommended">Recommended</string>
+    <string name="escalation_continue_chat_desc">Seamless transition in current conversation. Average reply in 45s.</string>
+    <string name="escalation_instant_callback">Instant Callback</string>
+    <string name="escalation_security_banner">Session token &amp; tier-2 verified authentication active</string>
+    <string name="escalation_confirm_connect">Confirm &amp; Connect</string>
+    <string name="escalation_back_to_ai">Back to AI Quick Fixes</string>
+    <string name="escalation_save_changes">Save Details</string>
+    <string name="escalation_cancel">Cancel</string>
+    <string name="escalation_callback_scheduled_title">Callback Confirmed</string>
+    <string name="escalation_callback_scheduled_body">Maya Chen (Tier-2 Specialist) is calling %1$s in ~2 minutes with your full order #8921-X summary.</string>
+
+    <!-- Receipt Modal -->
+    <string name="receipt_title">Refund Receipt</string>
+    <string name="receipt_order_label">Order Reference</string>
+    <string name="receipt_payment_label">Refund Destination</string>
+    <string name="receipt_status_label">Verification Status</string>
+    <string name="receipt_eta_label">Estimated Deposit</string>
+    <string name="receipt_auth_label">Merchant Auth ID</string>
+    <string name="receipt_close">Done</string>
+
+    <!-- Solutions Hub & Profile -->
+    <string name="solutions_title">Instant Self-Service</string>
+    <string name="solutions_subtitle">Verified automated playbooks &amp; live diagnostics</string>
+    <string name="solutions_search_placeholder">Search guides, orders, refunds…</string>
+    <string name="solutions_run_in_chat">Ask AI</string>
+    <string name="profile_verified_member">Priority Tier Member</string>
+    <string name="profile_avg_resolution">Avg. Resolution</string>
+    <string name="profile_tickets_solved">Solved Fast</string>
+    <string name="profile_auto_escalate">Auto-transfer AI context</string>
+    <string name="profile_instant_alerts">Push telemetry alerts</string>
+    <string name="profile_callback_number">Callback Number</string>
+    <string name="profile_update_phone">Update</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "QuickResolve",
+  "description": "AI-powered smart triage, instant fast-resolution chat, and seamless human specialist escalation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
